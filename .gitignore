@@ -1,0 +1,6 @@
+*.idea
+*.txt
+*.toml
+*.lp
+*.lock
+.venv
